@@ -1,9 +1,3 @@
-Viewed EmailServices.csproj:1-11
-
-I have analyzed `EmailServices_context.xml` and [`EmailServices.csproj`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/EmailServices/EmailServices.csproj). Below is the complete, structured `README.md` for the `EmailServices` project (`EmailServices/EmailServices.csproj`), designed for both human developers and AI agents.
-
----
-
 # `EmailServices` — Google Workspace OAuth2 Transactional Email & Living Draft-Template Engine
 
 ## 1. What and Why (Executive Summary)
@@ -148,7 +142,3 @@ The Gmail REST API requires raw RFC 2822 messages (`Message.Raw`) and payload pa
 | :--- | :--- | :--- | :--- |
 | [`IEmailService.cs`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/EmailServices/IEmailService.cs) | [`IEmailService`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/EmailServices/IEmailService.cs#L5-L8) / [`IEmailTemplateProvider`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/EmailServices/IEmailService.cs#L10-L13) | Abstractions for sending `MailMessage` instances (`SendEmail`) and retrieving template drafts (`GetTemplates`). | `System.Net.Mail.MailMessage` |
 | [`GmailService.cs`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/EmailServices/GmailService.cs) | [`GmailService`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/EmailServices/GmailService.cs#L12-L262) (`SendEmail`, `GetTemplates`, `CreateMimeMessage`, `CreateMimeBody`, `CreateFrom`) | Authenticates via Google OAuth2 (`FileDataStore`), fetches Gmail Drafts as `MailMessage` templates, converts HTML to plaintext via AngleSharp, and sends RFC 2822 MIME messages. | `Google.Apis.Gmail.v1`, `Google.Apis.Auth.OAuth2`, `AngleSharp.Html.Parser` |
-
----
-
-Ready for the next `repomix` XML context file (such as `ProblemSource.Tests` or `Web`), or let me know when you'd like to synthesize the overarching **Main `README.md`**!

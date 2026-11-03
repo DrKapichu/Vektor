@@ -1,33 +1,3 @@
-Viewed ProblemSourceModule.cs:1-100
-Viewed ProblemSourceProcessingMiddleware.cs:1-405
-Viewed IAggregationService.cs:1-61
-Viewed LogEventsToPhases.cs:1-437
-Viewed AiCoachAnalyzer.cs:1-442
-Viewed CategorizerDay5_24Q1.cs:1-44
-Viewed MnemoJapanese.cs:1-204
-Viewed Startup.cs:1-343
-Viewed Functions.cs:1-52
-Viewed CategorizerDay5_23Q1.cs:1-262
-Viewed TableEntityRepository.cs:1-24
-Viewed CachingBatchRepositoryFacade.cs:1-133
-Viewed AzureQueueEventDispatcher.cs:1-69
-Viewed TrainingsController.cs:1-425
-Viewed AggregatesController.cs:1-51
-Viewed CommHub.cs:1-73
-Viewed RunDayAnalyzersWork.cs:1-57
-Viewed QueueListener.cs:1-141
-Viewed UsersController.cs:1-253
-Viewed AzureTableUserGeneratedDataRepositoryProvider.cs:1-91
-
-Here is the comprehensive architectural analysis and production-ready `README.md` for the `ProblemSource` domain—the core neuroscience e-learning engine of the Vektor platform.
-
-*(Note: Because the `ProblemSource` context spans over 400 KB across multiple sub-projects, I also inspected the truncated files directly from the workspace to ensure 100% coverage of `ProblemSourceModule`, `TrainingApi`, `WebJob`, and `OldDbAdapter`.)*
-
----
-
-# Generated `README.md` for `ProblemSource/`
-
-```markdown
 # Vektor Core E-Learning & Cognitive Engine (`ProblemSource`)
 
 ## 1. What and Why (Executive Summary)
@@ -224,9 +194,3 @@ Extracts 59 psychometrically validated features from Training Days 1–5 to pred
 | `TrainingApi/RealTime/CommHub.cs` & `QueueListener.cs` | `class CommHub`<br>`class QueueListener` | Polls Azure Storage Queue for student ping events and broadcasts to authorized teachers via SignalR. | `Microsoft.AspNetCore.SignalR`, `Azure.Storage.Queues` |
 | `OldDb/Models/TrainingDbContext.cs` | `class TrainingDbContext : DbContext` | Legacy SQL Server EF Core context mapping accounts, phases, problems, answers, and HangFire tables. | `Microsoft.EntityFrameworkCore` |
 | `OldDbAdapter/RecreateLogFromOldDb.cs` | `class RecreateLogFromOldDb` | Reconstructs chronological `LogItem` event streams from legacy relational `Phase` records. | `OldDb.Models`, `ProblemSource.Models` |
-```
-
----
-
-### Ready for Next Context File
-The documentation for `ProblemSource` is complete. Please provide the next `repomix` XML context file (or let me know if you would like to generate separate nested READMEs for `TrainingApi`, `WebJob`, or `OldDbAdapter`, or move on to the remaining solution folders).

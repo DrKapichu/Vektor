@@ -1,9 +1,3 @@
-Viewed Common.csproj:1-11
-
-I have analyzed `Common_context.xml` and [`Common.csproj`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Common/Common.csproj). Below is the complete, structured `README.md` for the `Common` project (`Common/Common.csproj`), designed for both human developers and AI agents.
-
----
-
 # `Common` — Core Utilities, Azure OpenAI Client, IL Type Emitter & Psychometric Statistics Library
 
 ## 1. What and Why (Executive Summary)
@@ -185,6 +179,3 @@ This also eliminates the double enumeration (`values.Any() ? values.Sum() : defa
 | [`ExceptionExtensions.cs`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Common/ExceptionExtensions.cs) | [`ExceptionExtensions`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Common/ExceptionExtensions.cs#L4-L18) / [`ExceptionTools`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Common/ExceptionExtensions.cs#L20-L33) | Checks/extracts typed inner exceptions from `AggregateException` (`IsOrContains<T>`) and wraps fallible delegates (`TryOrDefault<T>`). | `System.AggregateException` |
 | [`DateTimeExtensions.cs`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Common/DateTimeExtensions.cs) | [`DateTimeExtensions`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Common/DateTimeExtensions.cs#L3-L7) (`ToUnixTimestamp`) | Converts `DateTime` to Unix epoch milliseconds. | `System.DateTime` |
 
----
-
-Ready for the next `repomix` XML context file (such as `ProblemSource.Tests` or `Web`), or let me know when you'd like to synthesize the overarching **Main `README.md`**!

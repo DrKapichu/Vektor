@@ -1,9 +1,3 @@
-Viewed ML.Helpers.csproj:1-7
-
-I have analyzed `ML.Helpers_context.xml` and [`ML.Helpers.csproj`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/ML.Helpers/ML.Helpers.csproj). Below is the complete, structured `README.md` for the `ML.Helpers` project (`ML.Helpers/ML.Helpers.csproj`), designed for both human developers and AI agents.
-
----
-
 # `ML.Helpers` — Declarative Feature Schema Metadata & ML Inference Contracts
 
 ## 1. What and Why (Executive Summary)
@@ -135,7 +129,3 @@ In production, `ML.Helpers` is deployed both inside the main **Azure App Service
 | [`ColumnTypeAttribute.cs`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/ML.Helpers/ColumnTypeAttribute.cs) | [`ColumnType`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/ML.Helpers/ColumnTypeAttribute.cs#L3-L12) / [`ColumnTypeAttribute`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/ML.Helpers/ColumnTypeAttribute.cs#L14-L22) | Declarative attribute and enum (`Numeric`, `Text`, `Categorical`, `Ignored`, `ImagePath`, `Label`, `UserId`) for annotating ML feature DTO properties. | `System.Attribute` |
 | [`ColumnInfo.cs`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/ML.Helpers/ColumnInfo.cs) | [`ColumnInfo`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/ML.Helpers/ColumnInfo.cs#L3-L25) (`Create(Type)`) | Holds column role mappings (`Label`, `UserId`, `Categorical`, `Ignore`) and extracts them via reflection from `[ColumnType]` attributes. | `ColumnTypeAttribute`, `System.Reflection` |
 | [`IMLPredictor.cs`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/ML.Helpers/IMLPredictor.cs) | [`IMLPredictor`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/ML.Helpers/IMLPredictor.cs#L3-L7) | Async interface (`Task<float?> Predict(ColumnInfo, Dictionary<string, object?>)`) for ML inference providers. | `ColumnInfo` |
-
----
-
-Ready for the next `repomix` XML context file (such as `ProblemSource.Tests` or `Web`), or let me know when you'd like to generate the overarching **Main `README.md`**!

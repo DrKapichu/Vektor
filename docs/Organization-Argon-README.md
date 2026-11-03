@@ -1,9 +1,3 @@
-Viewed Organization.csproj:1-11
-
-I have analyzed `Organization_context.xml` and [`Organization.csproj`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Organization/Organization.csproj). Below is the complete, structured `README.md` for the `Organization` project (`Organization/Organization.csproj`), designed for both human developers and AI agents.
-
----
-
 # `Organization` — Educational Hierarchy Domain Model, Graph Persistence & Roslyn Group-Query DSL
 
 ## 1. What and Why (Executive Summary)
@@ -230,6 +224,3 @@ Unlike the other projects in the solution which target `.NET 8.0` (`net8.0`), [`
 | [`Repositories/RepositoryService.cs`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Organization/Repositories/RepositoryService.cs) | [`RepositoryService`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Organization/Repositories/RepositoryService.cs#L12-L46) / [`IRepositoryService`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Organization/Repositories/RepositoryService.cs#L6-L11) | Coordinates `Schools`, `Classes`, and `Students` repositories and executes topological `StoreRefresh`. | `BusinessClassRepositoryOfT`, `IKeyValueStore` |
 | [`BooleanExpressionTree.cs`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Organization/BooleanExpressionTree.cs) | [`BooleanExpressionTree`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Organization/BooleanExpressionTree.cs#L7-L105) / [`SqlGroupExpressionRenderer`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Organization/BooleanExpressionTree.cs#L107-L197) | Parses C# boolean expressions with Roslyn (`CSharpSyntaxTree`) and renders SQL subqueries over `accounts_groups` and `groups` tables. | `Microsoft.CodeAnalysis.CSharp` |
 
----
-
-Ready for the next `repomix` XML context file (or let me know if you are ready to generate the overarching **Main `README.md`**)!

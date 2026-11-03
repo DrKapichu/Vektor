@@ -1,9 +1,3 @@
-Viewed Common.Web.csproj:1-18
-
-I have analyzed `Common.Web_context.xml` and [`Common.Web.csproj`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Common.Web/Common.Web.csproj). Below is the complete, structured `README.md` for the `Common.Web` project (`Common.Web/Common.Web.csproj`), designed for both human developers and AI agents.
-
----
-
 # `Common.Web` — Shared ASP.NET Core Host Infrastructure, Pipeline Router & Azure Table Telemetry Sink
 
 ## 1. What and Why (Executive Summary)
@@ -178,7 +172,3 @@ Why does `!o.PropertyType.IsSealed` distinguish nested configuration POCOs from 
 | [`ProcessingMiddlewareExtensions.cs`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Common.Web/ProcessingMiddlewareExtensions.cs) | [`HttpRequestExtensions`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Common.Web/ProcessingMiddlewareExtensions.cs#L11-L27) (`ReadBodyAsStringAsync`) | Extension method to rewind (if seekable) and read `HttpRequest.Body` as a string. | `Microsoft.AspNetCore.Http` |
 | [`TypedConfiguration.cs`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Common.Web/TypedConfiguration.cs) | [`TypedConfiguration`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Common.Web/TypedConfiguration.cs#L6-L73) (`Bind`, `ConfigureTypedConfiguration`) | Binds `IConfiguration` sections to POCOs, recursively registers nested config singletons, and runs `IValidateOptions<T>`. | `Microsoft.Extensions.Configuration`, `Microsoft.Extensions.Options` |
 | [`ServiceConfiguration.cs`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Common.Web/ServiceConfiguration.cs) | [`ServiceConfiguration`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Common.Web/ServiceConfiguration.cs#L10-L52) (`ConfigureProcessingPipelineServices`, `ConfigurePlugins`, `ConfigureApplicationInsights`) | Bootstraps shared web services, invokes `IPluginModule` hooks, and configures Application Insights telemetry. | `IPluginModule`, `Microsoft.ApplicationInsights` |
-
----
-
-Ready for the next `repomix` XML context file (such as `ProblemSource.Tests` or `Web`), or let me know when you'd like to synthesize the overarching **Main `README.md`**!

@@ -1,9 +1,3 @@
-Viewed Organization.Tests.csproj:1-26
-
-I have analyzed `Organization.Tests_context.xml` and [`Organization.Tests.csproj`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Organization.Tests/Organization.Tests.csproj). Below is the complete, structured `README.md` for the `Organization.Tests` project (`Organization.Tests/Organization.Tests.csproj`), designed for both human developers and AI agents.
-
----
-
 # `Organization.Tests` — Domain Graph Benchmarks, Roslyn SQL Transpiler Verification & Swedish School Registry Importer
 
 ## 1. What and Why (Executive Summary)
@@ -163,7 +157,3 @@ Wait—how can [`ReadExcel.cs`](file:///home/drkapichu/Downloads/Vektor/WebProce
 | [`TagQueryRenderTests.cs`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Organization.Tests/TagQueryRenderTests.cs) | [`TagQueryRenderTests`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Organization.Tests/TagQueryRenderTests.cs#L6-L97) / [`SimpleExpressionRenderer`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Organization.Tests/TagQueryRenderTests.cs#L53-L96) | Validates `BooleanExpressionTree.ParseAndRender` and `SqlGroupExpressionRenderer` with legacy tag-query syntax normalization. | `BooleanExpressionTree`, `SqlGroupExpressionRenderer`, `Shouldly` |
 | [`ReadExcel.cs`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Organization.Tests/ReadExcel.cs) | [`ReadExcel`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Organization.Tests/ReadExcel.cs#L10-L214) / [`SchoolBase`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Organization.Tests/ReadExcel.cs#L170-L192) / [`BasicSchool`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Organization.Tests/ReadExcel.cs#L193-L196) / [`Highschool`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Organization.Tests/ReadExcel.cs#L198-L201) | Parses Skolverket's `Skolenhetsregistret` Excel workbook into `BasicSchool` and `Highschool` records; tests `Newtonsoft.Json` `init`/`[JsonConstructor]` support. | `ClosedXML.Excel`, `Newtonsoft.Json`, `Shouldly` |
 | [`Usings.cs`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/Organization.Tests/Usings.cs) | `global using Xunit;` | Global xUnit namespace import for all test files. | `xunit` |
-
----
-
-Ready for the next `repomix` XML context file—or let me know if you'd like to proceed with any remaining test projects or the overarching **Main `README.md`**!

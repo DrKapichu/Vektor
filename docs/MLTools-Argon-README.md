@@ -1,10 +1,3 @@
-Viewed MLTools.csproj
-Viewed ML.Dynamic.csproj:1-16
-
-I have analyzed `MLTools_context.xml` and [`ML.Dynamic.csproj`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/MLTools/ML.Dynamic.csproj). Below is the complete, structured `README.md` for the `MLTools` directory (`MLTools/ML.Dynamic.csproj`), designed for both human developers and AI agents.
-
----
-
 # `MLTools` (`ML.Dynamic`) — Schema-Driven Dynamic ML.NET Inference Engine
 
 ## 1. What and Why (Executive Summary)
@@ -137,6 +130,3 @@ Notice that [`CreateGenericPrediction`](file:///home/drkapichu/Downloads/Vektor/
 | [`MLDynamicPredict.cs`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/MLTools/MLDynamicPredict.cs) | [`ML.Dynamic.MLDynamicPredict`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/MLTools/MLDynamicPredict.cs#L8-L87) | Loads ML.NET models and executes schema-driven predictions using runtime IL-emitted input/output types (`CreateType`, `PredictFromModel`, `Predict`). | `Microsoft.ML`, `Common.DynamicTypeFactory`, `ML.Helpers.ColumnInfo` |
 | [`ML.Dynamic.csproj`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/MLTools/ML.Dynamic.csproj) | Project Definition (`ML.Dynamic`) | Defines `.NET 9.0` class library linking `Common`, `ML.Helpers`, and `Microsoft.ML`. | `Common.csproj`, `ML.Helpers.csproj`, `Microsoft.ML` |
 
----
-
-Ready for the next `repomix` XML context file (such as `ProblemSource.Tests` or `Web`), or let me know when you'd like to generate the overarching **Main `README.md`**!

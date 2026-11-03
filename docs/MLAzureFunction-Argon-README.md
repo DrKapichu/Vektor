@@ -1,9 +1,3 @@
-Viewed ML.AzureFunction.csproj:1-40
-
-I have analyzed `ML.AzureFunction_context.xml` and [`ML.AzureFunction.csproj`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/ML.AzureFunction/ML.AzureFunction.csproj). Below is the complete, structured `README.md` for the `ML.AzureFunction` project (`ML.AzureFunction/ML.AzureFunction.csproj`), designed for both human developers and AI agents.
-
----
-
 # `ML.AzureFunction` — Serverless ML.NET / LightGBM Cognitive Outcome Prediction Endpoint
 
 ## 1. What and Why (Executive Summary)
@@ -135,6 +129,3 @@ And because `JuliaMLModel_Reg.zip` was trained using AutoML's LightGBM trainer (
 | [`Function1.cs`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/ML.AzureFunction/Function1.cs) | [`Function1`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/ML.AzureFunction/Function1.cs#L11-L58) / [`Body`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/ML.AzureFunction/Function1.cs#L60-L64) / [`MLPredictor`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/ML.AzureFunction/Function1.cs#L66-L78) | HTTP Trigger (`[Function("Function1")]`) that deserializes `{ ColumnInfo, Parameters }`, scores `JuliaMLModel_Reg.zip` via `MLDynamicPredict`, and returns `{ Predicted }`. | `Microsoft.Azure.Functions.Worker.Http`, `ML.Dynamic.MLDynamicPredict`, `ML.Helpers`, `Newtonsoft.Json` |
 | [`ML.AzureFunction.csproj`](file:///home/drkapichu/Downloads/Vektor/WebProcessor/ML.AzureFunction/ML.AzureFunction.csproj) | Project & Asset Configuration | Configures `.NET 9.0` Azure Functions v4 worker, references `Microsoft.ML.LightGbm` and `ML.Dynamic`, and bundles `Resources/Models/JuliaMLModel_Reg.zip`. | `Microsoft.ML.LightGbm`, `ML.Dynamic.csproj` |
 
----
-
-Ready for the next `repomix` XML context file (such as `ProblemSource.Tests` or `Web`), or let me know when you'd like to synthesize the overarching **Main `README.md`**!
